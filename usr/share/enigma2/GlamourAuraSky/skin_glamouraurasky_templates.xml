@@ -214,6 +214,7 @@
     <menu key="netftp_setup" image="GACommon/images/netftp.png" />
     <menu key="netmounts_setup" image="GACommon/images/netmounts.png" />
     <menu key="networkservices_setup" image="GACommon/images/netservices.png" />
+    <menu key="network_services" image="GACommon/images/netservices.png" />
     <menu key="netmounts_manager" image="GACommon/images/netmounts_manager.png" />
     <menu key="netmounts_browser" image="GACommon/images/netmounts.png" />
     <menu key="netnfs_setup" image="GACommon/images/netnfs.png" />
@@ -225,6 +226,7 @@
     <menu key="netushare_setup" image="GACommon/images/ushare.png" />
     <menu key="netvpn_setup" image="GACommon/images/netvpn.png" />
     <menu key="network" image="GACommon/images/network.png" />
+    <menu key="network_overview" image="GACommon/images/network.png" />
     <menu key="openwebif" image="GACommon/images/webif.png" />
     <menu key="password_setup" image="GACommon/images/pininput.png" />
     <!-- Storage -->

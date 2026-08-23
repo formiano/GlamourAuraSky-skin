@@ -46,6 +46,15 @@
     <widget name="HelpWindow" position="540,740" size="1320,120" zPosition="11" transparent="1" alphatest="blend" />
     <panel name="FullKeys1" />
   </screen>
+    <screen name="NetworkOverview" position="0,0" size="1920,1080" title="MAC-address settings" flags="wfNoBorder" backgroundColor="transparent">
+    <ePixmap pixmap="GlamourAuraSky/menu/accentglowt810.png" position="540,635" size="810,45" zPosition="5" alphatest="blend" transparent="1" />
+    <ePixmap pixmap="GlamourAuraSky/menu/accentglowb810.png" position="1040,810" size="810,45" zPosition="5" alphatest="blend" transparent="1" />
+    <panel name="ScreenElements2" />
+    <ePixmap position="50,315" size="400,400" pixmap="GACommon/images/nim2.png" alphatest="on" transparent="1" zPosition="5" />
+    <widget name="list" font="Regular; 32" position="540,90" size="1305,645" itemHeight="50" scrollbarMode="showOnDemand" backgroundColor="background20" transparent="1" selectionPixmap="GlamourAuraSky/selections/aurasel.png" zPosition="5" />
+     <widget source="details" render="Label" position="540,655" size="1305,300" font="Regular; 32" backgroundColor="background20" foregroundColor="sky" zPosition="13" transparent="1" />
+    <panel name="FullKeys1" />
+  </screen>
   <screen name="NetworkSamba" position="0,0" size="1920,1080" title="Samba Setup" flags="wfNoBorder" backgroundColor="transparent">
     <panel name="ScreenElements2" />
     <ePixmap position="50,315" size="400,400" pixmap="GACommon/images/samba.png" alphatest="on" transparent="1" zPosition="5" />
@@ -135,6 +144,11 @@
     <ePixmap position="50,315" size="400,400" pixmap="GACommon/images/netservices.png" alphatest="on" transparent="1" zPosition="5" />
     <panel name="NetworkCommon" />
   </screen>
+  <screen name="NetworkServices" position="0,0" size="1920,1080" title="Network Services" flags="wfNoBorder" backgroundColor="transparent">
+    <panel name="ScreenElements2" />
+    <ePixmap position="50,315" size="400,400" pixmap="GACommon/images/netservices.png" alphatest="on" transparent="1" zPosition="5" />
+    <widget name="list" font="Regular; 32" position="540,90" size="1305,750" scrollbarMode="showOnDemand" selectionPixmap="GlamourAuraSky/selections/aurasel.png" alphatest="off" backgroundColor="background20" itemHeight="50" enableWrapAround="1" transparent="1" zPosition="9" />
+  </screen>
   <screen name="NetworkPassword" position="0,0" size="1920,1080" title="Network Password" flags="wfNoBorder" backgroundColor="transparent" alphatest="on">
     <panel name="ScreenElements2" />
     <ePixmap position="50,315" size="400,400" pixmap="GACommon/images/pininput.png" alphatest="on" transparent="1" zPosition="5" />
@@ -221,7 +235,7 @@
     <ePixmap position="1700,780" size="120,60" zPosition="10" pixmap="GlamourAuraSky/buttons/key_menu_big.png" transparent="1" alphatest="blend" />
     <panel name="FullKeys1" />
   </screen>
-  <screen name="NetworkMountsMenu" position="0,0" size="1920,1080" title="Mounts Setup" flags="wfNoBorder" backgroundColor="transparent">
+  <screen name="NetworkMountsOverview" position="0,0" size="1920,1080" title="Mounts Setup" flags="wfNoBorder" backgroundColor="transparent">
     <panel name="ScreenElements2" />
     <ePixmap position="50,315" size="400,400" pixmap="GACommon/images/netmounts.png" alphatest="on" transparent="1" zPosition="5" />
     <widget name="menulist" font="Regular; 45" position="540,90" size="1305,560" itemHeight="80" scrollbarMode="showOnDemand" backgroundColor="background20" transparent="1" selectionPixmap="GlamourAuraSky/selections/updatesel.png" zPosition="5" />
