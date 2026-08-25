@@ -387,6 +387,14 @@
     <widget name="config" font="Regular; 32" position="540,75" size="1305,750" scrollbarMode="showOnDemand" selectionPixmap="GlamourAuraSky/selections/aurasel.png" alphatest="off" backgroundColor="background20" itemHeight="50" enableWrapAround="1" transparent="1" zPosition="9" />
     <panel name="FullKeys1" />
   </screen>
+  <screen name="NetworkMountEdit" position="0,0" size="1920,1080" title="Mount Manager" flags="wfNoBorder" backgroundColor="transparent">
+    <panel name="ScreenElements2" />
+    <ePixmap position="50,315" size="400,400" pixmap="GACommon/images/input_devices.png" alphatest="on" transparent="1" zPosition="5" />
+    <widget name="config" font="Regular;32" position="540,75" size="1305,750" scrollbarMode="showOnDemand" selectionPixmap="GlamourAuraSky/selections/aurasel.png" alphatest="off" backgroundColor="background20" itemHeight="50" enableWrapAround="1" transparent="1" zPosition="9" />
+    <widget source="introduction" render="Label" position="540,840" size="1305,50" font="Regular;28" halign="center" valign="center" transparent="1" zPosition="9" />
+    <widget name="HelpWindow" position="0,0" size="1,1" transparent="1" />
+    <panel name="FullKeys1" />
+</screen>
   <!-- 05. HOTKEY SCREENS -->
   <screen name="ButtonSetup" position="0,0" size="1920,1080" title="Button Setup" flags="wfNoBorder" backgroundColor="transparent">
     <panel name="ScreenElements2" />
