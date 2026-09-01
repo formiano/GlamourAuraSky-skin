@@ -3063,7 +3063,7 @@
   </screen>
   <!--  Cam Name -->
   <screen name="CamName" flags="wfNoBorder">
-    <widget source="session.CurrentService" render="Label" position="50,990" size="500,35" font="Numbers; 30" halign="left" zPosition="2" backgroundColor="deepgrey" transparent="1" text="CCCam2.3.0+Oscam svn11370" valign="center" noWrap="1" foregroundColor="sky">
+    <widget source="session.CurrentService" render="Label" position="50,990" size="500,35" font="Regular; 30" halign="left" zPosition="2" backgroundColor="deepgrey" transparent="1" text="CCCam2.3.0+Oscam svn11370" valign="center" noWrap="1" foregroundColor="sky">
       <convert type="GlamourAccess">CamName</convert>
     </widget>
   </screen>

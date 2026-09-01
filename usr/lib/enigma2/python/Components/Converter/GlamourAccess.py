@@ -358,10 +358,9 @@ class GlamourAccess(Poll, Converter):
 				caids = list(set(info.getInfoObject(iServiceInformation.sCAIDs)))
 
 				if self.type == self.CAMNAME:
+					if hasattr(config, "infobar") and hasattr(config.infobar, "CamName") and not config.infobar.CamName.value:
+						return ""
 					return self.CamName()
-
-				if self.type == self.CAIDINFO:
-					return self.CaidInfo()
 
 				if caids or ecm_info:
 					if caids:

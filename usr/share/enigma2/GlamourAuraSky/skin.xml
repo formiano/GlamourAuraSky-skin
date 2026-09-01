@@ -1394,7 +1394,7 @@
       <convert type="ConditionalShowHide" />
     </widget>
     <!-- Crypt Info  -->
-    <widget source="session.CurrentService" render="Label" position="380,902" size="520,35" font="Numbers; 30" halign="left" zPosition="2" backgroundColor="background20" transparent="1" text="Cam Name" valign="center" noWrap="1" foregroundColor="sky">
+    <widget source="session.CurrentService" render="Label" position="380,902" size="520,35" font="Regular; 30" halign="left" zPosition="10" backgroundColor="background20" transparent="1" text="Cam Name" valign="center" noWrap="1" foregroundColor="sky">
       <convert type="GlamourAccess">CamName</convert>
     </widget>
     <ePixmap pixmap="GACommon/caids/ird_no.png" position="900,903" size="50,25" zPosition="3" alphatest="blend" transparent="1" />
