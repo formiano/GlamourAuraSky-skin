@@ -1808,7 +1808,7 @@ if not self["videofps"].text:
   <!-- 02. Help Screen -->
   <screen name="HelpMenu" position="0,0" size="1920,1080" title="Help" flags="wfNoBorder" backgroundColor="transparent">
     <panel name="ScreenElements2" />
-    <panel name="HelpKeys" />
+ <!--<panel name="HelpKeys" />-->
     <widget name="list" position="535,70" size="1305,800" font="Regular; 32" itemHeight="50" scrollbarMode="showOnDemand" transparent="1" selectionPixmap="GlamourAuraSky/selections/aurasel.png" alphatest="off" zPosition="4" />
     <!-- New Help -->
     <panel name="RCKeys" />
@@ -3295,7 +3295,7 @@ if not self["videofps"].text:
     <widget name="wizard" position="50,315" size="400,400" pixmap="GACommon/images/wizard.png" alphatest="on" transparent="1" zPosition="5" />
     <panel name="Wizard1" />
     <panel name="LanguageKey" />
-    <panel name="RemoteWizard" />
+     <!-- <panel name="RemoteWizard" />-->
     <panel name="RCKeys" />
   </screen>
   <!-- 03. Dream Package Wizard -->
@@ -3312,7 +3312,7 @@ if not self["videofps"].text:
     <panel name="Wizard1" />
     <panel name="LanguageKey" />
     <panel name="RCKeys" />
-    <panel name="RemoteWizard" />
+    <!-- <panel name="RemoteWizard" />-->
   </screen>
   <!-- 05. Language Wizard -->
   <screen name="LanguageWizard" position="0,0" size="1920,1080" title="Language" flags="wfNoBorder" backgroundColor="transparent">
@@ -3330,7 +3330,7 @@ if not self["videofps"].text:
         }
       </convert>
     </widget>
-    <panel name="RemoteWizard" />
+    <!-- <panel name="RemoteWizard" />-->
     <panel name="RCKeys" />
   </screen>
   <!-- 06. Network Wizard -->
@@ -3340,7 +3340,7 @@ if not self["videofps"].text:
     <panel name="Wizard1" />
     <panel name="LanguageKey" />
     <panel name="RCKeys" />
-    <panel name="RemoteWizard" />
+    <!-- <panel name="RemoteWizard" />-->
   </screen>
   <!-- 07. Start Wizard -->
   <screen name="StartWizard" position="0,0" size="1920,1080" title="Welcome..." flags="wfNoBorder" backgroundColor="transparent">
@@ -3350,7 +3350,7 @@ if not self["videofps"].text:
     <panel name="Wizard1" />
     <panel name="LanguageKey" />
     <panel name="RCKeys" />
-    <panel name="RemoteWizard" />
+    <!-- <panel name="RemoteWizard" />-->
   </screen>
   <!-- 08. Video Wizard -->
   <screen name="VideoWizard" position="0,0" size="1920,1080" title="Default settings" flags="wfNoBorder" backgroundColor="transparent">
@@ -3367,7 +3367,7 @@ if not self["videofps"].text:
     </widget>
     <widget name="config" font="Regular; 33" position="950,520" size="870,400" itemHeight="50" zPosition="14" scrollbarMode="showOnDemand" selectionPixmap="GlamourAuraSky/selections/filesel.png" alphatest="off" transparent="1" />
     <panel name="LanguageKey" />
-    <panel name="RemoteWizard" />
+    <!-- <panel name="RemoteWizard" />-->
     <panel name="RCKeys" />
     <widget name="portpic" position="740,630" size="192,192" zPosition="18" transparent="1" alphatest="blend" />
   </screen>

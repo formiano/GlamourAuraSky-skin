@@ -1014,7 +1014,7 @@
     <widget name="InfoPixmap" position="50,315" size="400,400" pixmap="GACommon/icons/message/input_info.png" alphatest="on" transparent="1" zPosition="7" />
     <panel name="Wizard1" />
     <panel name="LanguageKey" />
-    <panel name="RemoteWizard" />
+    <!-- <panel name="RemoteWizard" />-->
     <panel name="RCKeys" />
   </screen>
   <screen name="TutorialWizard" title="Tutorial Wizard..." position="0,0" size="1920,1080" backgroundColor="transparent" flags="wfNoBorder">
@@ -1022,7 +1022,7 @@
     <widget name="wizard" position="50,315" size="400,400" pixmap="GACommon/images/expert.png" alphatest="on" transparent="1" zPosition="5" />
     <panel name="Wizard1" />
     <panel name="LanguageKey" />
-    <panel name="RemoteWizard" />
+    <!-- <panel name="RemoteWizard" />-->
     <panel name="RCKeys" />
   </screen>
   <screen name="CleanupWizardConfiguration" position="0,0" size="1920,1080" title="CleanupWizard settings" flags="wfNoBorder" backgroundColor="transparent">
@@ -1046,7 +1046,7 @@
     </widget>
     <widget name="config" font="Regular; 32" position="800,430" size="1050,400" itemHeight="50" zPosition="14" scrollbarMode="showOnDemand" selectionPixmap="GlamourAuraSky/selections/aurasel.png" alphatest="off" transparent="1" />
     <panel name="LanguageKey" />
-    <panel name="RemoteWizard" />
+    <!-- <panel name="RemoteWizard" />-->
     <panel name="RCKeys" />
     <widget name="HelpWindow" position="540,830" size="1305,130" zPosition="11" transparent="1" alphatest="blend" />
   </screen>

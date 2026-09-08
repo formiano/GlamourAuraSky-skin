@@ -3717,7 +3717,7 @@
   </screen>
   <!-- 12. HELP KEYS -->
   <screen name="RCKeys" flags="wfNoBorder">
-    <widget name="rc" position="215,200" size="180,550" pixmaps="skin_default/rc.png,skin_default/rcold.png" alphatest="blend" transparent="1" zPosition="10" />
+    <widget name="rc" position="215,200" size="180,550" alphatest="blend" transparent="1" zPosition="10" />
     <widget alphatest="blend" name="indicatorU0" pixmap="skin_default/yellow_circle23x23.png" position="165,160" offset="11,11" size="23,23" zPosition="11" />
     <widget alphatest="blend" name="indicatorU1" pixmap="skin_default/yellow_circle23x23.png" position="165,160" offset="11,11" size="23,23" zPosition="11" />
     <widget alphatest="blend" name="indicatorU2" pixmap="skin_default/yellow_circle23x23.png" position="165,160" offset="11,11" size="23,23" zPosition="11" />

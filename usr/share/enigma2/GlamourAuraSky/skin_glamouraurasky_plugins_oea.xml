@@ -1137,7 +1137,7 @@
     <widget name="wizard" position="50,315" size="400,400" pixmap="GACommon/images/autotimer.png" alphatest="on" transparent="1" zPosition="5" />
     <panel name="Wizard1" />
     <panel name="LanguageKey" />
-    <panel name="RemoteWizard" />
+   <!-- <panel name="RemoteWizard" /> -->
   </screen>
   <!-- Youtube TV -->
   <screen name="YoutubeTVWindow" position="0, 0" flags="wfNoBorders" title="Start YouTube TV" backgroundColor="transparent" size="1920, 1080">
