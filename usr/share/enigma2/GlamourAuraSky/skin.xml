@@ -3355,7 +3355,7 @@ if not self["videofps"].text:
   <!-- 08. Video Wizard -->
   <screen name="VideoWizard" position="0,0" size="1920,1080" title="Default settings" flags="wfNoBorder" backgroundColor="transparent">
     <panel name="ScreenElements2" />
-    <widget name="wizard" position="50,315" size="400,400" pixmap="GACommon/images/video_finetune.png" alphatest="on" transparent="1" zPosition="5" />
+    <ePixmap position="50,315" size="400,400" pixmap="GACommon/images/video_finetune.png" alphatest="on" transparent="1" zPosition="5" />
     <widget name="text" position="750,60" size="1095,450" font="Regular; 34" backgroundColor="background20" transparent="1" zPosition="7" foregroundColor="sky" valign="center" halign="center" />
     <widget source="list" render="Listbox" position="950,520" size="870,400" enableWrapAround="1" scrollbarMode="showOnDemand" backgroundColor="background20" transparent="1" selectionPixmap="GlamourAuraSky/selections/filesel.png" alphatest="off" zPosition="13">
       <convert type="TemplatedMultiContent">
@@ -3369,7 +3369,7 @@ if not self["videofps"].text:
    <!-- <panel name="LanguageKey" />-->
     <!-- <panel name="RemoteWizard" />-->
     <panel name="RCKeys" />
-    <widget name="portpic" position="740,630" size="192,192" zPosition="18" transparent="1" alphatest="blend" />
+   <!-- <widget name="portpic" position="740,630" size="192,192" zPosition="18" transparent="1" alphatest="blend" />-->
   </screen>
   <!-- 09. Install Ipkg Updater -->
   <screen name="InstallWizardIpkgUpdater" position="0,0" size="1920,1080" title="Install Ipkg Updater" flags="wfNoBorder" backgroundColor="transparent">
