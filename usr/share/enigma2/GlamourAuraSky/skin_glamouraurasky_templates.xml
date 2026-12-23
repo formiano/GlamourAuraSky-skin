@@ -987,9 +987,7 @@
   </screen>
   <!-- 02-0. Menu General -->
   <screen name="MainMenuTiles" flags="wfNoBorder">
-    <widget source="menuimage" render="Pixmap" position="515,425" size="180,180" scale="1" transparent="1" alphatest="on" zPosition="5">
-      <convert type="ConditionalShowHide" />
-    </widget>
+  <widget name="menuimage" position="515,425" size="180,180" alphatest="on" conditional="menuimage" scaleFlags="scaleCenter" transparent="1" zPosition="5" />
   </screen>
   <!-- 02-1. MainMenu -->
   <screen name="MenuMain" flags="wfNoBorder">
@@ -1110,7 +1108,7 @@
       <convert type="MenuEntryCompare">DeviceManager</convert>
       <convert type="ConditionalShowHide" />
     </widget>
-    <widget source="menu" render="Pixmap" pixmap="GACommon/oscam/camd.png" position="515,425" size="180,180" scale="1" transparent="1" alphatest="on" zPosition="5">
+    <widget source="menu" render="Pixmap" pixmap="GACommon/images/camd.png" position="515,425" size="180,180" scale="1" transparent="1" alphatest="on" zPosition="5">
       <convert type="MenuEntryCompare">OscamSmartcard_setup</convert>
       <convert type="ConditionalShowHide" />
     </widget>
